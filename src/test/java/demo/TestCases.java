@@ -374,7 +374,7 @@ public class TestCases extends ExcelDataProvider { // Lets us read the data
                                 .findElements(By.xpath(
                                                 "/html/body/ytd-app/div[1]/ytd-page-manager/ytd-browse[4]/ytd-two-column-browse-results-renderer/div[1]/ytd-rich-grid-renderer/div[6]/ytd-rich-section-renderer[2]/div/ytd-rich-shelf-renderer/div[1]"));
                 int sumLikes = 0;
-
+                // got
                 for (int i = 0; i < 3 && i < newsPosts.size(); i++) {
                         WebElement post = newsPosts.get(i);
                         String title = post.findElement(By.xpath(".//h3")).getText().trim();
