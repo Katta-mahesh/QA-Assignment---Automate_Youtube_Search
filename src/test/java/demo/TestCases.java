@@ -329,7 +329,7 @@ public class TestCases extends ExcelDataProvider { // Lets us read the data
 
                 } catch (Exception e) {
                         softAssert.fail("Test Case 02 failed due to exception: " + e.getMessage());
-                }
+                } // executed succesfully
         }
 
         @Test
